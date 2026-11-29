@@ -1,16 +1,16 @@
 {
   "metrics": {
     "citations": {
-      "all": 755,
-      "recent": 750
+      "all": 740,
+      "recent": 735
     },
     "h-index": {
       "all": 14,
       "recent": 14
     },
     "i10-index": {
-      "all": 19,
-      "recent": 19
+      "all": 18,
+      "recent": 18
     }
   },
   "publications": [
@@ -83,7 +83,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:KlAtU1dfN6UC",
       "authors": "DM Le, OS Patil, CF Nino, WE Dixon",
       "venue": "IEEE Transactions on Neural Networks and Learning Systems 36 (4), 6299-6313, 2024",
-      "cited": 33,
+      "cited": 34,
       "year": 2024
     },
     {
@@ -132,14 +132,6 @@
       "authors": "HM Sweatland, OS Patil, WE Dixon",
       "venue": "IEEE Transactions on Automatic Control, 2026",
       "cited": 14,
-      "year": 2026
-    },
-    {
-      "title": "You've Got a Golden Ticket: Improving Generative Robot Policies With A Single Noise Vector",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:2P1L_qKh6hAC",
-      "authors": "O Patil, O Biza, T Weng, K Schmeckpeper, W Thomason, X Zhang, ...",
-      "venue": "arXiv preprint arXiv:2603.15757, 2026",
-      "cited": 12,
       "year": 2026
     },
     {
@@ -295,22 +287,6 @@
       "year": 2023
     },
     {
-      "title": "StageCraft: Execution Aware Mitigation of Distractor and Obstruction Failures in VLA Models",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:35N4QoGY0k4C",
-      "authors": "KM Pangaonkar, PK Rath, O Patil, N Gopalan",
-      "venue": "2026 IEEE/RSJ International Conference on Intelligent Robots and Systems …, 2026",
-      "cited": 2,
-      "year": 2026
-    },
-    {
-      "title": "Meanings and measurements: Multi-agent probabilistic grounding for vision-language navigation",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:vV6vV6tmYwMC",
-      "authors": "S Padhan, L Jain, BM Shah, O Patil, T Nguyen, N Gopalan",
-      "venue": "arXiv preprint arXiv:2603.19166, 2026",
-      "cited": 1,
-      "year": 2026
-    },
-    {
       "title": "Riemannian Lyapunov Optimizer: A Unified Framework for Optimization",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:bEWYMUwI8FkC",
       "authors": "Y Wang, OS Patil, WE Dixon",
@@ -335,28 +311,12 @@
       "year": 2025
     },
     {
-      "title": "Design and Implementation of a Java-Based Client-Server Application",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:RYcK_YlVTxYC",
-      "authors": "O Patil, A Shirbhate",
-      "venue": "arXiv preprint arXiv:2404.10107, 2024",
-      "cited": 1,
-      "year": 2024
-    },
-    {
       "title": "Accelerated gradient approach for neural network adaptive control of nonlinear systems",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:YsMSGLbcyi4C",
       "authors": "DM Le, OS Patil, CF Nino, WE Dixon",
       "venue": "2022 IEEE 61st Conference on Decision and Control (CDC), 3475-3480, 2022",
       "cited": 1,
       "year": 2022
-    },
-    {
-      "title": "Self-Supervised Keyframe Discovery for Horizon-Invariant Behavior Cloning",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:ldfaerwXgEUC",
-      "authors": "PK Rath, O Patil, N Gopalan",
-      "venue": "arXiv preprint arXiv:2610.10857, 2026",
-      "cited": 0,
-      "year": 2026
     },
     {
       "title": "Adaptive Control as an Information Gradient Flow: Excitation, Constraints, Energy, and Stochastic Learning",
@@ -411,14 +371,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:NaGl4SEjCO4C",
       "authors": "O Sudhir Patil",
       "venue": "arXiv e-prints, arXiv: 2609.32289, 2026",
-      "cited": 0,
-      "year": 2026
-    },
-    {
-      "title": "StageCraft: Execution Aware Mitigation of Distractor and Obstruction Failures in VLA Models",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:lSLTfruPkqcC",
-      "authors": "K Milind Pangaonkar, P Rath, O Patil, N Gopalan",
-      "venue": "arXiv e-prints, arXiv: 2603.20659, 2026",
       "cited": 0,
       "year": 2026
     },
@@ -493,14 +445,6 @@
       "venue": "IFAC-PapersOnLine 53 (2), 6340-6345, 2020",
       "cited": 0,
       "year": 2020
-    },
-    {
-      "title": "Motion Composition and Interpolation Using Diffusion Models",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:70eg2SAEIzsC",
-      "authors": "O Patil, N Gopalan",
-      "venue": "",
-      "cited": 0,
-      "year": 0
     }
   ],
   "source": "live-script",
