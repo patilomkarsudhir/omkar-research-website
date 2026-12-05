@@ -1,8 +1,8 @@
 {
   "metrics": {
     "citations": {
-      "all": 742,
-      "recent": 737
+      "all": 743,
+      "recent": 738
     },
     "h-index": {
       "all": 14,
@@ -191,6 +191,14 @@
       "year": 2025
     },
     {
+      "title": "Saturated RISE controllers with exponential stability guarantees: A projected dynamical systems approach",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:Wp0gIr-vW9MC",
+      "authors": "OS Patil, R Kamalapurkar, WE Dixon",
+      "venue": "IEEE Transactions on Automatic Control 70 (7), 4936-4942, 2025",
+      "cited": 7,
+      "year": 2025
+    },
+    {
       "title": "Lyapunov-based dropout deep neural network (Lb-DDNN) adaptive controller",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:TFP_iSt0sucC",
       "authors": "S Akbari, EJ Griffis, OS Patil, WE Dixon",
@@ -219,14 +227,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:3fE2CSJIrl8C",
       "authors": "OS Patil, DM Le, EJ Griffis, WE Dixon",
       "venue": "IEEE Access 13, 117943-117952, 2025",
-      "cited": 6,
-      "year": 2025
-    },
-    {
-      "title": "Saturated RISE controllers with exponential stability guarantees: A projected dynamical systems approach",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:Wp0gIr-vW9MC",
-      "authors": "OS Patil, R Kamalapurkar, WE Dixon",
-      "venue": "IEEE Transactions on Automatic Control 70 (7), 4936-4942, 2025",
       "cited": 6,
       "year": 2025
     },
