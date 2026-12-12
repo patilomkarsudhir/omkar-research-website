@@ -3,6 +3,7 @@ export const NAV_LINKS = [
   { href: "/arc-lab", label: "ARC Lab" },
   { href: "/research", label: "Research" },
   { href: "/publications", label: "Publications" },
+  { href: "/courses", label: "Courses" },
   { href: "/cv", label: "CV" },
   { href: "/fun-stuff", label: "Fun Stuff" },
   { href: "/contact", label: "Contact" },
