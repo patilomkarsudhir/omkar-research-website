@@ -146,6 +146,16 @@ export default function EE7500Page() {
         <div className="mt-10 space-y-10">
           <section aria-labelledby="lectures-heading">
             <h2 id="lectures-heading" className="mb-4 text-section-title">Lectures</h2>
+            <a
+              href={`${courseRoot}/lectures/ee7500_complete_lecture_notes.pdf`}
+              target="_blank"
+              rel="noreferrer"
+              className="mb-4 inline-flex items-center gap-2 rounded border border-[var(--border-soft)] bg-[var(--panel)] px-4 py-3 font-medium text-[var(--accent)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent-strong)]"
+            >
+              <FileText aria-hidden="true" className="h-4 w-4" />
+              Complete lecture notes (Lectures 1-25)
+              <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
+            </a>
             <MaterialsTable caption="EE 7500 lectures" materials={lectures} showDates />
           </section>
 
