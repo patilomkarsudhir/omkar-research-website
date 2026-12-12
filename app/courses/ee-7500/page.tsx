@@ -56,6 +56,8 @@ const homeworks: CourseMaterial[] = [
 
 const homeworkSolutions: CourseMaterial[] = [
   { label: "Homework 1", title: "Homework 1 Solutions", href: `${courseRoot}/assignments/assignment1_solutions.pdf` },
+  { label: "Homework 2", title: "Homework 2 Solutions", href: `${courseRoot}/assignments/assignment2_solutions.pdf` },
+  { label: "Homework 3", title: "Homework 3 Solutions", href: `${courseRoot}/assignments/assignment3_solutions.pdf` },
 ];
 
 const exams: CourseMaterial[] = [
