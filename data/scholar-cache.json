@@ -1,8 +1,8 @@
 {
   "metrics": {
     "citations": {
-      "all": 750,
-      "recent": 745
+      "all": 754,
+      "recent": 749
     },
     "h-index": {
       "all": 14,
@@ -51,7 +51,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:2osOgNQ5qMEC",
       "authors": "OS Patil, A Isaly, B Xian, WE Dixon",
       "venue": "IEEE Control Systems Letters 6, 1592-1597, 2021",
-      "cited": 53,
+      "cited": 54,
       "year": 2021
     },
     {
@@ -63,18 +63,18 @@
       "year": 2022
     },
     {
-      "title": "Accelerated gradient approach for deep neural network-based adaptive control of unknown nonlinear systems",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:KlAtU1dfN6UC",
-      "authors": "DM Le, OS Patil, CF Nino, WE Dixon",
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems 36 (4), 6299-6313, 2024",
-      "cited": 35,
-      "year": 2024
-    },
-    {
       "title": "Adaptive safety with a rise-based disturbance observer",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:MXK_kJrjxJIC",
       "authors": "A Isaly, OS Patil, HM Sweatland, RG Sanfelice, WE Dixon",
       "venue": "IEEE Transactions on Automatic Control 69 (7), 4883-4890, 2024",
+      "cited": 36,
+      "year": 2024
+    },
+    {
+      "title": "Accelerated gradient approach for deep neural network-based adaptive control of unknown nonlinear systems",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:KlAtU1dfN6UC",
+      "authors": "DM Le, OS Patil, CF Nino, WE Dixon",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems 36 (4), 6299-6313, 2024",
       "cited": 35,
       "year": 2024
     },
@@ -167,6 +167,14 @@
       "year": 2025
     },
     {
+      "title": "Exponential stability with RISE controllers for uncertain nonlinear systems with unknown time-varying state delays",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:eQOLeE2rZwMC",
+      "authors": "OS Patil, KJ Stubbs, PM Amy, WE Dixon",
+      "venue": "2022 IEEE 61st conference on decision and control (CDC), 6431-6435, 2022",
+      "cited": 9,
+      "year": 2022
+    },
+    {
       "title": "Accelerated gradient approach for neural network-based adaptive control of nonlinear systems",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:M3NEmzRMIkIC",
       "authors": "DM Le, OS Patil, C Nino, WE Dixon",
@@ -175,26 +183,18 @@
       "year": 2022
     },
     {
-      "title": "Exponential stability with RISE controllers for uncertain nonlinear systems with unknown time-varying state delays",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:eQOLeE2rZwMC",
-      "authors": "OS Patil, KJ Stubbs, PM Amy, WE Dixon",
-      "venue": "2022 IEEE 61st conference on decision and control (CDC), 6431-6435, 2022",
+      "title": "Saturated RISE controllers with exponential stability guarantees: A projected dynamical systems approach",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:Wp0gIr-vW9MC",
+      "authors": "OS Patil, R Kamalapurkar, WE Dixon",
+      "venue": "IEEE Transactions on Automatic Control 70 (7), 4936-4942, 2025",
       "cited": 8,
-      "year": 2022
+      "year": 2025
     },
     {
       "title": "Lyapunov-based adaptive deep system identification for approximate dynamic programming",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:TQgYirikUcIC",
       "authors": "WA Makumi, OS Patil, WE Dixon",
       "venue": "Automatica 180, 112462, 2025",
-      "cited": 7,
-      "year": 2025
-    },
-    {
-      "title": "Saturated RISE controllers with exponential stability guarantees: A projected dynamical systems approach",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:Wp0gIr-vW9MC",
-      "authors": "OS Patil, R Kamalapurkar, WE Dixon",
-      "venue": "IEEE Transactions on Automatic Control 70 (7), 4936-4942, 2025",
       "cited": 7,
       "year": 2025
     },
@@ -317,6 +317,14 @@
       "venue": "2022 IEEE 61st Conference on Decision and Control (CDC), 3475-3480, 2022",
       "cited": 1,
       "year": 2022
+    },
+    {
+      "title": "Output Feedback RISE Controllers With Exponential Tracking",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:g5m5HwL7SMYC",
+      "authors": "OS Patil",
+      "venue": "arXiv preprint arXiv:2612.14362, 2026",
+      "cited": 0,
+      "year": 2026
     },
     {
       "title": "Adaptive Control as an Information Gradient Flow: Excitation, Constraints, Energy, and Stochastic Learning",
