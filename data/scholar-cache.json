@@ -1,8 +1,8 @@
 {
   "metrics": {
     "citations": {
-      "all": 754,
-      "recent": 749
+      "all": 755,
+      "recent": 750
     },
     "h-index": {
       "all": 14,
@@ -51,7 +51,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:2osOgNQ5qMEC",
       "authors": "OS Patil, A Isaly, B Xian, WE Dixon",
       "venue": "IEEE Control Systems Letters 6, 1592-1597, 2021",
-      "cited": 54,
+      "cited": 55,
       "year": 2021
     },
     {
