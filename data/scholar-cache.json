@@ -1,8 +1,8 @@
 {
   "metrics": {
     "citations": {
-      "all": 755,
-      "recent": 750
+      "all": 759,
+      "recent": 754
     },
     "h-index": {
       "all": 14,
@@ -23,20 +23,20 @@
       "year": 2021
     },
     {
+      "title": "Lyapunov-based long short-term memory (Lb-LSTM) neural network-based control",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:ufrVoPGSRksC",
+      "authors": "EJ Griffis, OS Patil, ZI Bell, WE Dixon",
+      "venue": "IEEE Control Systems Letters 7, 2976-2981, 2023",
+      "cited": 66,
+      "year": 2023
+    },
+    {
       "title": "Adaptive control of time-varying parameter systems with asymptotic tracking",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:u-x6o8ySG0sC",
       "authors": "OS Patil, R Sun, S Bhasin, WE Dixon",
       "venue": "IEEE Transactions on Automatic Control 67 (9), 4809-4815, 2022",
       "cited": 65,
       "year": 2022
-    },
-    {
-      "title": "Lyapunov-based long short-term memory (Lb-LSTM) neural network-based control",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:ufrVoPGSRksC",
-      "authors": "EJ Griffis, OS Patil, ZI Bell, WE Dixon",
-      "venue": "IEEE Control Systems Letters 7, 2976-2981, 2023",
-      "cited": 64,
-      "year": 2023
     },
     {
       "title": "Adaptive safety with multiple barrier functions using integral concurrent learning",
@@ -71,6 +71,14 @@
       "year": 2024
     },
     {
+      "title": "Lyapunov-based physics-informed long short-term memory (LSTM) neural network-based adaptive control",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:hqOjcs7Dif8C",
+      "authors": "RG Hart, EJ Griffis, OS Patil, WE Dixon",
+      "venue": "IEEE control systems letters 8, 13-18, 2023",
+      "cited": 36,
+      "year": 2023
+    },
+    {
       "title": "Accelerated gradient approach for deep neural network-based adaptive control of unknown nonlinear systems",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:KlAtU1dfN6UC",
       "authors": "DM Le, OS Patil, CF Nino, WE Dixon",
@@ -79,11 +87,11 @@
       "year": 2024
     },
     {
-      "title": "Lyapunov-based physics-informed long short-term memory (LSTM) neural network-based adaptive control",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:hqOjcs7Dif8C",
-      "authors": "RG Hart, EJ Griffis, OS Patil, WE Dixon",
-      "venue": "IEEE control systems letters 8, 13-18, 2023",
-      "cited": 35,
+      "title": "Lyapunov-based long short-term memory (Lb-LSTM) neural network-based adaptive observer",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:0EnyYjriUFMC",
+      "authors": "EJ Griffis, OS Patil, RG Hart, WE Dixon",
+      "venue": "IEEE Control Systems Letters 8, 97-102, 2023",
+      "cited": 21,
       "year": 2023
     },
     {
@@ -101,14 +109,6 @@
       "venue": "2022 American Control Conference (ACC), 806-811, 2022",
       "cited": 21,
       "year": 2022
-    },
-    {
-      "title": "Lyapunov-based long short-term memory (Lb-LSTM) neural network-based adaptive observer",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:0EnyYjriUFMC",
-      "authors": "EJ Griffis, OS Patil, RG Hart, WE Dixon",
-      "venue": "IEEE Control Systems Letters 8, 97-102, 2023",
-      "cited": 20,
-      "year": 2023
     },
     {
       "title": "Deep Lyapunov-based physics-informed neural networks (DeLb-PINN) for adaptive control design",
@@ -323,6 +323,22 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:g5m5HwL7SMYC",
       "authors": "OS Patil",
       "venue": "arXiv preprint arXiv:2612.14362, 2026",
+      "cited": 0,
+      "year": 2026
+    },
+    {
+      "title": "Optimizing in the Cloud Compression of Files",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:HoB7MX3m0LUC",
+      "authors": "P Pinki, M Kuber, O Patil, AK Paul, V Naik",
+      "venue": "arXiv preprint arXiv:2612.12904, 2026",
+      "cited": 0,
+      "year": 2026
+    },
+    {
+      "title": "Output Feedback RISE Controllers With Exponential Tracking",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:pqnbT2bcN3wC",
+      "authors": "O Sudhir Patil",
+      "venue": "eprint arXiv: 2612.14362, arXiv: 2612.14362, 2026",
       "cited": 0,
       "year": 2026
     },
