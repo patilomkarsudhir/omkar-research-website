@@ -1,8 +1,8 @@
 {
   "metrics": {
     "citations": {
-      "all": 759,
-      "recent": 754
+      "all": 762,
+      "recent": 757
     },
     "h-index": {
       "all": 14,
@@ -19,7 +19,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:qjMakFHDy7sC",
       "authors": "OS Patil, DM Le, ML Greene, WE Dixon",
       "venue": "IEEE Control Systems Letters 6, 1855-1860, 2021",
-      "cited": 124,
+      "cited": 125,
       "year": 2021
     },
     {
@@ -27,7 +27,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:ufrVoPGSRksC",
       "authors": "EJ Griffis, OS Patil, ZI Bell, WE Dixon",
       "venue": "IEEE Control Systems Letters 7, 2976-2981, 2023",
-      "cited": 66,
+      "cited": 67,
       "year": 2023
     },
     {
@@ -43,7 +43,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:9yKSN-GCB0IC",
       "authors": "A Isaly, OS Patil, RG Sanfelice, WE Dixon",
       "venue": "2021 American Control Conference (ACC), 3719-3724, 2021",
-      "cited": 59,
+      "cited": 60,
       "year": 2021
     },
     {
@@ -327,14 +327,6 @@
       "year": 2026
     },
     {
-      "title": "Optimizing in the Cloud Compression of Files",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:HoB7MX3m0LUC",
-      "authors": "P Pinki, M Kuber, O Patil, AK Paul, V Naik",
-      "venue": "arXiv preprint arXiv:2612.12904, 2026",
-      "cited": 0,
-      "year": 2026
-    },
-    {
       "title": "Output Feedback RISE Controllers With Exponential Tracking",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:pqnbT2bcN3wC",
       "authors": "O Sudhir Patil",
@@ -395,6 +387,14 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:NaGl4SEjCO4C",
       "authors": "O Sudhir Patil",
       "venue": "arXiv e-prints, arXiv: 2609.32289, 2026",
+      "cited": 0,
+      "year": 2026
+    },
+    {
+      "title": "EE 7500: Nonlinear, Adaptive, and Learning-Based Control of Robots",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:SeFeTyx0c_EC",
+      "authors": "OS Patil",
+      "venue": "TC (x) 1 (v2), v3, 2026",
       "cited": 0,
       "year": 2026
     },
