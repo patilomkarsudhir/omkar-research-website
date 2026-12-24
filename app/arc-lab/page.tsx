@@ -46,15 +46,6 @@ const principalInvestigator = {
   bio: "Dr. Omkar Sudhir Patil is an Assistant Professor in the Department of Electrical and Computer Engineering at Louisiana State University and the founder and director of the Adaptive Control and Robotics (ARC) Lab. He received his Ph.D. in Mechanical Engineering from the University of Florida, where he later served as a Postdoctoral Research Associate and Research Scientist. His research develops mathematically certified learning and control methods for uncertain nonlinear and robotic systems, with emphasis on Lyapunov-based deep learning, adaptive control, safe autonomy, and multi-agent systems. He received the University of Florida Graduate Student Research Award in 2023 for outstanding research in mechanical and aerospace engineering.",
 };
 
-const doctoralResearchers = [
-  {
-    name: "Hossein Papi",
-    role: "Ph.D. Student",
-    photo: "/Student Photos/Hossein.jpg",
-    bio: "Hossein Papi is a Ph.D. student in the Department of Electrical and Computer Engineering at Louisiana State University, conducting research in the Adaptive Control and Robotics (ARC) Lab under the supervision of Dr. Omkar Sudhir Patil. He received his B.S. in Iran and his M.S. degree in Mechanical and Aerospace Engineering from the University of Florida, building a strong foundation in nonlinear control systems, multi-agent frameworks, and autonomous networks through previous research experiences. His current doctoral research focuses on Lyapunov-based deep neural network control and structure-constrained learning architectures for robotic systems, bridging rigorous theoretical stability guarantees with practical implementations.",
-  },
-];
-
 const mastersResearchers = [
   {
     name: "Nasser Mohammed",
@@ -201,17 +192,6 @@ export default function ARCLabPage() {
               Principal Investigator
             </p>
             <MemberCard member={principalInvestigator} isPrincipalInvestigator />
-          </div>
-
-          <div>
-            <p className="mb-3 text-sm font-semibold uppercase text-[var(--accent)]">
-              Doctoral Researchers
-            </p>
-            <div className="grid gap-5">
-              {doctoralResearchers.map((member) => (
-                <MemberCard key={member.name} member={member} />
-              ))}
-            </div>
           </div>
 
           <div>
