@@ -1,8 +1,8 @@
 {
   "metrics": {
     "citations": {
-      "all": 762,
-      "recent": 757
+      "all": 764,
+      "recent": 759
     },
     "h-index": {
       "all": 14,
@@ -19,7 +19,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:qjMakFHDy7sC",
       "authors": "OS Patil, DM Le, ML Greene, WE Dixon",
       "venue": "IEEE Control Systems Letters 6, 1855-1860, 2021",
-      "cited": 125,
+      "cited": 126,
       "year": 2021
     },
     {
@@ -27,7 +27,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:ufrVoPGSRksC",
       "authors": "EJ Griffis, OS Patil, ZI Bell, WE Dixon",
       "venue": "IEEE Control Systems Letters 7, 2976-2981, 2023",
-      "cited": 67,
+      "cited": 68,
       "year": 2023
     },
     {
@@ -317,6 +317,14 @@
       "venue": "2022 IEEE 61st Conference on Decision and Control (CDC), 3475-3480, 2022",
       "cited": 1,
       "year": 2022
+    },
+    {
+      "title": "Lyapunov-Based Graph Neural Networks for Multi-Agent Adaptive Control",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=EtkfNQMAAAAJ&pagesize=100&citation_for_view=EtkfNQMAAAAJ:ZHo1McVdvXMC",
+      "authors": "BC Fallin, CF Nino, OS Patil, ZI Bell, WE Dixon",
+      "venue": "IEEE Access, 2026",
+      "cited": 0,
+      "year": 2026
     },
     {
       "title": "Output Feedback RISE Controllers With Exponential Tracking",
